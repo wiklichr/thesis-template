@@ -35,7 +35,7 @@
 % while keeping hyphenation rules correct. Should you add another one
 % in the list, please ensure that `english` is the last one. The last
 % language is used to control standard hyphenation.
-\usepackage[ngerman,french,english]{babel}
+%\usepackage[ngerman,french,english]{babel}
 
 \RequirePackage[autostyle=true]{csquotes} % Context-sensitive quotation marks
 \RequirePackage{makeidx}  % For creating indices
@@ -165,7 +165,7 @@
 
 \RequirePackage{amsmath}
 \RequirePackage{amsthm}
-\RequirePackage{dsfont}
+%\RequirePackage{dsfont}
 
 % Fix the spacing of \left and \right. Use these with the proper bracket
 % in order to ensure that they scale automatically.
@@ -178,8 +178,14 @@
 \DeclareMathOperator {\dist}            {dist}
 \DeclareMathOperator {\im}              {im}
 
-\newcommand{\domain}{\ensuremath{\mathds{D}}}
-\newcommand{\real}  {\ensuremath{\mathds{R}}}
+
+
+\newcommand{\domain}{\ensuremath{\mathbb{D}}}
+\newcommand{\real}  {\ensuremath{\mathbb{R}}}
+
+%tirei pq estava dando problema ao complicar
+%\newcommand{\domain}{\ensuremath{\mathds{D}}}
+%\newcommand{\real}  {\ensuremath{\mathds{R}}}
 
 % Proper differential operators
 \newcommand{\diff}[1]{\ensuremath{\operatorname{d}\!{#1}}}
